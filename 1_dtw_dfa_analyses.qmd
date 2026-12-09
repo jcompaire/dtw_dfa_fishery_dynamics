@@ -7,7 +7,7 @@ Assistant Researcher - **CESIMAR (CONICET)** \| Assistant Professor - **UNPSJB**
 
 Code to replicate the statistical analyses and generate figures performed in the sections **2.1 Study site and Fishing data**, **3.1 Time series clustering** and **3.2 Dynamic Factor Analyses** of the manuscript:
 
-Compaire, J.C., Irigoyen, A.J. Simionato C.G. & Acha, E.M. (2026). Multiscale environmental forcing of multispecies fishery dynamics across climate timescales. Submitted to *Fisheries Oceanography*, **XXX** <https://doi.org/XXXXX> \|
+Compaire, J.C., Irigoyen, A.J. Simionato C.G. & Acha, E.M. (2027). Multiscale environmental forcing of multispecies fishery dynamics across climate timescales. *Fisheries Oceanography*, **36(1)**, 50-72 <https://doi.org/10.1111/fog.70067> \|
 
 ---
 title: " Code 1 of 2 - Multiscale fishery variability"

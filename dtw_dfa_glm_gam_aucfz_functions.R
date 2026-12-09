@@ -12,11 +12,11 @@
 ##
 ## Code to replicate the statistical analyses and generate figures 
 ## performed in the manuscript:
-## Compaire, J.C., Irigoyen, A.J. Simionato C.G. & Acha, E.M. (2026).
+## Compaire, J.C., Irigoyen, A.J. Simionato C.G. & Acha, E.M. (2027).
 ## Multiscale environmental forcing of multispecies fishery dynamics across
 ## climate timescales
-## Fisheries Oceanography, XXX
-## https://doi.org/XXXXX
+## Fisheries Oceanography, 36(1), 50-72 
+## https://doi.org/10.1111/fog.70067
 ##
 ## -- -- -- -- -- -- -- -- -- -- -- -- --
 #
@@ -1250,7 +1250,7 @@ print_glm_nested_results <- function(glm_result) {
             cat("Backward:", glms_summary_final_first$backward[i], "\n\n")
             
             # Print summary
-            print(glms_summary_final_first$summary[[i]])
+            cat(glms_summary_final_first$summary[[i]], sep = "\n")
             cat("\n----------------------------------------------------\n")
           }
         }
