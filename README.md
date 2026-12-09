@@ -46,7 +46,7 @@ This work is part of our commitment to Open Science. All code is shared under a 
 ```
 Compaire, J.C., Irigoyen, A.J., Simionato, C.G. & Acha, E.M. (2027).
 Multiscale environmental forcing of multispecies fishery dynamics across climate timescales.
-Fisheries Oceanography, 36(1), 50-72, https://doi.org/10.1111/fog.12688
+Fisheries Oceanography, 36(1), 50-72, https://doi.org/10.1111/fog.70067
 ```
 [![DOI:10.1111/fog.70067](http://img.shields.io/badge/DOI-10.1111/fog.70067-b45f06.svg)](https://doi.org/10.1111/fog.70067)
 
